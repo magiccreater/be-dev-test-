@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Customer Directory</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="toolbar" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Catch Design backend test</p>
+          <h1 id="page-title">Customer directory</h1>
+        </div>
+        <form id="filters" class="filters" role="search">
+          <label>
+            Search
+            <input name="search" type="search" placeholder="Name, email, company..." />
+          </label>
+          <label>
+            City
+            <input name="city" type="text" placeholder="e.g. London" />
+          </label>
+          <button type="submit">Apply</button>
+        </form>
+      </section>
+
+      <section class="status" aria-live="polite">
+        <span id="summary">Loading customers...</span>
+        <div class="pager">
+          <button id="previous" type="button">Previous</button>
+          <button id="next" type="button">Next</button>
+        </div>
+      </section>
+
+      <ul id="customers" class="customer-list" aria-label="Customers"></ul>
+    </main>
+    <script src="/script.js" defer></script>
+  </body>
+</html>

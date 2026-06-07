@@ -1,0 +1,7 @@
+services:
+  customer-directory:
+    build: .
+    ports:
+      - "8000:80"
+    volumes:
+      - ./data:/var/www/html/data
